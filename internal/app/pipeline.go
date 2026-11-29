@@ -12,9 +12,9 @@ import (
 	"path/filepath"
 	"strings"
 
-	"github.com/kitsunesan13/zif/internal/archive"
-	"github.com/kitsunesan13/zif/internal/e27"
-	"github.com/kitsunesan13/zif/internal/term"
+	"github.com/Kitsunesan13/zif/internal/archive"
+	"github.com/Kitsunesan13/zif/internal/e27"
+	"github.com/Kitsunesan13/zif/internal/term"
 )
 
 func randomStem() (string, error) {

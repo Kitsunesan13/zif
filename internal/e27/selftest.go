@@ -14,7 +14,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/kitsunesan13/zif/internal/archive"
+	"github.com/Kitsunesan13/zif/internal/archive"
 )
 
 func randBytes(n int) []byte {

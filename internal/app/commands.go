@@ -10,9 +10,9 @@ import (
 	"path/filepath"
 	"strings"
 
-	"github.com/kitsunesan13/zif/internal/e27"
-	"github.com/kitsunesan13/zif/internal/secret"
-	"github.com/kitsunesan13/zif/internal/term"
+	"github.com/Kitsunesan13/zif/internal/e27"
+	"github.com/Kitsunesan13/zif/internal/secret"
+	"github.com/Kitsunesan13/zif/internal/term"
 )
 
 // PrintHelp prints the usage text.

@@ -12,7 +12,7 @@ import (
 	"io"
 	"os"
 
-	"github.com/kitsunesan13/zif/internal/secret"
+	"github.com/Kitsunesan13/zif/internal/secret"
 )
 
 type EncWriter struct {
